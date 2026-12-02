@@ -226,7 +226,7 @@ export const brand: BrandConfig = {
   },
 
   // ── FOOTER CREDIT ──────────────────────────────────────────
-  CREDIT_TEXT: 'Site by Lee Enterprises Unlimited',
+  CREDIT_TEXT: 'Lee Enterprises Unlimited',
   CREDIT_URL: 'https://leeenterprisesunlimited.com',
 };
 

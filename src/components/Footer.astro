@@ -49,7 +49,7 @@ const year = new Date().getFullYear();
   <div class="wrap bottom mono">
     <span>© {year} {brand.BRAND_NAME}</span>
     <a href="/privacy">{copy.footer.privacy}</a>
-    <a class="credit" href={brand.CREDIT_URL} target="_blank" rel="noopener">{brand.CREDIT_TEXT}</a>
+    <span class="credit">Built and operated by <a href={brand.CREDIT_URL} target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">{brand.CREDIT_TEXT}</a>.</span>
   </div>
 </footer>
 
